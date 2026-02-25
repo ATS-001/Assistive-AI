@@ -1,0 +1,5 @@
+{
+  "name": "AssistiveAI",
+  "description": "Multimodal AI-Based Assistive Communication System for Special Needs Healthcare Support.",
+  "requestFramePermissions": ["camera"]
+}
